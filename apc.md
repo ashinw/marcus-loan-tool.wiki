@@ -1,3 +1,4 @@
+```json
 {
   "identity":{
     "firstname":"Marcus",
@@ -38,3 +39,4 @@
     "existingCreditsCount":1
   }
 }
+```
